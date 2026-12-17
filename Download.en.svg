@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="50" viewBox="0 0 320 50"><title>Download for Windows</title>
+ <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f8dfa3"/><stop offset="1" stop-color="#d8ae68"/></linearGradient></defs>
+ <rect x="1" y="1" width="318" height="48" rx="9" stroke="#ad863e" fill="url(#gold)"/>
+ <path d="M30 13v16m-7-7 7 7 7-7M20 30v5h20v-5" fill="none" stroke="#13242d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="177" y="31" font-family="Arial,DejaVu Sans,sans-serif" font-weight="bold" font-size="18" text-anchor="middle" fill="#13242d">Download for Windows</text></svg>
